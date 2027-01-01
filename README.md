@@ -36,7 +36,7 @@ If you already have Minnal, quit it first. Download the latest DMG, then choose 
 
 If macOS says "The application Minnal can't be opened" after you received the file through a chat or mail app, delete Minnal and the DMG, then download it from the link above in a browser.
 
-Minnal 3.4.0 is signed and checked by Apple.
+Minnal is signed and checked by Apple.
 
 ## Your data
 
