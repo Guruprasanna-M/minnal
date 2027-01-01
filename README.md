@@ -8,13 +8,15 @@ Minnal listens locally, so listening itself doesn't use your ChatGPT allowance. 
 
 Minnal estimates up to 95% fewer uncached input tokens than an agent that sends a screenshot at every step. This is an estimate.
 
+**Requires a Mac with Apple silicon (M1 or later). Intel Macs are not supported.**
+
 **[Download Minnal for Mac](https://github.com/Guruprasanna-M/minnal/releases/latest/download/Minnal.dmg)** · [Latest release and what's new](https://github.com/Guruprasanna-M/minnal/releases/latest)
 
 This repository is the download page for Minnal, not the app's source code.
 
 ## Talk naturally
 
-While Minnal works, say "Actually, make it 4 pm" to change a request or "Then open my calendar" to add the next task. Interrupt it as it speaks, or say "Never mind" to drop the task. Minnal asks before sending a message, and that takes a click.
+Ask Minnal to open a link in a research chat, summarize recent posts, and put the findings into an Excel sheet with dates and descriptions. While it works, change the request, add another task, interrupt it as it speaks, or say "Never mind" to drop the task. Minnal asks before sending a message, and that takes a click.
 
 ## What you need
 
